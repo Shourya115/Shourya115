@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Shourya Shaga
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=1000&color=64FFDA&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js;Flutter+Developer;Building+Modern+Web+Applications;Always+Learning+Something+New+🚀" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=1000&color=64FFDA&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Next.js+%7C+React+%7C+Node.js;Flutter+Developer;Building+Modern+Web+Applications;Always+Learning+Something+New+🚀" />
 
 <br/>
 
@@ -36,10 +36,16 @@
 
 </div>
 
+<div align="center">
+
+[About](#-about-me) • [Projects](#-featured-projects) • [Tech Stack](#-tech-stack) • [Stats](#-github-stats) • [Connect](#-connect-with-me)
+
+</div>
+
 ## ◈ About Me
 ```typescript
 const shourya = {
-  role:       "Frontend Developer",
+  role:       "Full Stack Developer",
   location:   "India 🇮🇳",
   focus:      ["Next.js", "React", "Firebase", "Tailwind CSS"],
   mobile:     ["Flutter", "Dart"],
@@ -48,6 +54,16 @@ const shourya = {
   motto:      "Ship fast. Design beautifully. Scale infinitely.",
 };
 ```
+
+<br/>
+
+## ◈ Featured Projects
+
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| **Pulse Green** | AI-powered urban greening platform for citizens, experts and authorities | JavaScript | [Live](https://pulse-green-zeta.vercel.app) • [Code](https://github.com/Shourya115/Pulse-Green) |
+| **College Prediction** | AI-powered college prediction platform | TypeScript | [Live](https://college-prediction-ashy.vercel.app) • [Code](https://github.com/Shourya115/College-Prediction) |
+| **CodeBlue** | Voice-powered emergency response assistant for Code Blue events | JavaScript | [Code](https://github.com/Shourya115/CodeBlue) |
 
 <br/>
 
@@ -74,6 +90,7 @@ const shourya = {
 ![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=64FFDA)
 ![Firestore](https://img.shields.io/badge/Firestore-0d1117?style=for-the-badge&logo=firebase&logoColor=64FFDA)
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=node.js&logoColor=64FFDA)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=64FFDA)
 
 </td>
 </tr>
@@ -108,9 +125,9 @@ const shourya = {
 ## ◈ GitHub Stats
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Shourya115&show_icons=true&theme=transparent&hide_border=true&title_color=64FFDA&icon_color=64FFDA&text_color=cdd6f4&bg_color=0d1117" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=Shourya115&show_icons=true&theme=transparent&hide_border=true&title_color=64FFDA&icon_color=64FFDA&text_color=cdd6f4&bg_color=0d1117" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shourya115&layout=compact&theme=transparent&hide_border=true&title_color=64FFDA&text_color=cdd6f4&bg_color=0d1117" />
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shourya115&layout=compact&theme=transparent&hide_border=true&title_color=64FFDA&text_color=cdd6f4&bg_color=0d1117" />
 
 </div>
 
@@ -118,7 +135,7 @@ const shourya = {
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Shourya115&theme=transparent&hide_border=true&stroke=64FFDA&ring=64FFDA&fire=ff6e96&currStreakLabel=64FFDA&background=0d1117&sideLabels=cdd6f4&dates=cdd6f4&currStreakNum=ffffff&sideNums=ffffff"/>
+<img src="https://streak-stats.demolab.com/?user=Shourya115&theme=transparent&hide_border=true&stroke=64FFDA&ring=64FFDA&fire=ff6e96&currStreakLabel=64FFDA&background=0d1117&sideLabels=cdd6f4&dates=cdd6f4&currStreakNum=ffffff&sideNums=ffffff"/>
 
 </div>
 
